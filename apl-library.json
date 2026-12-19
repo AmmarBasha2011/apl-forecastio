@@ -1,0 +1,20 @@
+{
+  "name": "forecastio",
+  "package": "python-forecastio",
+  "version": "1.0.0",
+  "title": "مكتبة forecastio للغة APL",
+  "description": "مكتبة forecastio للغة APL. كلمات عربية للغة APL تلف حزمة forecastio.",
+  "entry": "forecastio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-forecastio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "forecastio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-forecastio"
+}
